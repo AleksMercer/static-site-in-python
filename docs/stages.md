@@ -8,7 +8,7 @@
 
 ```sh
 # создание виртуального окружения
-python -m venv venv
+python -m venv .venv
 
 # активация виртуального окружения
 source ./.venv/Scripts/activate
