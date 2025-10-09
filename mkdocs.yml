@@ -1,15 +1,11 @@
 site_name: Python static site
-site_url: https://github.com/python
-site_description: "Создание и развертывание статического сайта"
-site_author: "https://github.com/AleksMercer"
+site_url: https://aleksmercer.github.io/PythonStaticSite/
+site_description: "Educational project for the course 'Design and Deployment of Web Solutions in the Python Ecosystem'. Task 2.2"
+site_author: "Aleks K."
 
 theme:
-  name: material
-  language: ru
-  features:
-    - navigation.tabs
-    - navigation.sections
-    - search.suggest
+  name: null
+  custom_dir: ./theme/
 
 nav:
   - Главная: index.md
@@ -21,12 +17,7 @@ plugins:
 
 docs_dir: docs
 site_dir: site
-extra_css:
-  - css/custom.css
-extra_javascript:
-  - js/custom.js
 
 extra:
   social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/AleksMercer/static-site-in-python
+      link: https://aleksmercer.github.io/PythonStaticSite/
